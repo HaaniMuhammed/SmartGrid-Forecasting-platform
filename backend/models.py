@@ -1,6 +1,6 @@
 from sqlalchemy import Column, Integer, Float, DateTime
 from datetime import datetime
-from backend.database import Base
+from .database import Base
 
 class SensorData(Base):
     __tablename__ = "sensor_data"
